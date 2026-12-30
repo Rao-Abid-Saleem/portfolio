@@ -2,9 +2,9 @@
 
 import { useState } from "react";
 import {
-  BarChart3, Building2, CreditCard, FileSignature, FileText, Fingerprint, ImageUp, KeyRound,
-  Layers, MapPin, MessagesSquare, ReceiptText, ShieldCheck, Smartphone, Sparkles, Store,
-  Target, UserCheck, UsersRound, Wallet, Webhook,
+  BarChart3, Boxes, Building2, CreditCard, FileSignature, FileText, Fingerprint, ImageUp, KeyRound,
+  Layers, MapPin, MessagesSquare, ReceiptText, ShieldCheck, ShoppingCart, Smartphone, Sparkles, Store,
+  Target, TicketPercent, UserCheck, UsersRound, Wallet, Webhook,
 } from "lucide-react";
 import CaseDeck from "./CaseDeck";
 import type { Mock } from "./ProjectMock";
@@ -54,6 +54,36 @@ const projects: Project[] = [
       chips: [
         { icon: Smartphone, label: "Mobile", at: LEFT_CHIP },
         { icon: Building2, label: "Portal", at: RIGHT_CHIP },
+      ],
+    },
+  },
+  {
+    id: "vending",
+    title: "Vending Machine Platform",
+    category: "Microservices",
+    description:
+      "A vending-machine backend split into auth, users, stores, products and subscriptions services, for store owners, mechanics, admins and the vending app.",
+    techStack: ["Node.js", "Express", "TypeScript", "MongoDB", "Mongoose", "Inversify", "AWS S3"],
+    keyFeatures: [
+      "Five services, each with its own codebase",
+      "Machine slots, stock and expiry-batch tracking",
+      "Orders, discounts, coupons and gift cards",
+      "Sales reports for store owners and admins",
+      "Mechanic sign-in with OTP and PIN",
+      "Cash management and maintenance endpoints",
+    ],
+    mock: {
+      rgb: "225 29 72", hi: "#fecdd3", ink: "#be123c",
+      app: "Vending", appIcon: Store, headline: "Every machine, in stock",
+      tiles: [
+        { icon: Boxes, label: "Slots & stock" },
+        { icon: ShoppingCart, label: "Orders" },
+        { icon: TicketPercent, label: "Discounts" },
+        { icon: BarChart3, label: "Reports" },
+      ],
+      chips: [
+        { icon: Layers, label: "5 services", at: LEFT_CHIP },
+        { icon: KeyRound, label: "OTP & PIN", at: RIGHT_CHIP },
       ],
     },
   },
